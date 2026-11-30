@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC9",
+  "version": "1.0.0-RC10",
   "runtime_generation": 1,
-  "published_at": "2026-11-30T03:45:13.798151+00:00",
+  "published_at": "2026-11-30T08:46:58.498865+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC9 候选交付版（RC）",
-    "提供全橙单色柄、橙蓝双色柄、橙黄蓝/橙蓝黄三色柄与四色彩色柄，支持统一单色与按实际孔位数逐路设色",
-    "新增按规格独立配色绑定与「+ 同款异色」多配色同框出片",
-    "新增旧架构显卡（如 GTX 10 系列）精准识别与渲染进行中升级防中断保护"
+    "连接器产品视频工作台 V1.0.0-RC10 候选交付版（RC）",
+    "新增低内存分块渲染防溢出与未完成任务「继续渲染」断点续跑，大幅降低多规格长视频内存占用且不影响高配独显速度",
+    "修复在线升级自动重启进程树清理导致升级中断的问题",
+    "提供直观手柄色预设、按孔位数逐路设色、按规格独立配色与「+ 同款异色」多色同框出片"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC9_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC9/ProductVideoStudio_V1.0.0-RC9_Patch.pvs",
-    "bytes": 2083137,
-    "sha256": "2EDD661AE243011B2C1C4AF3C6D220B54D6B30BE8EB8E472B732270DDFC6DCBA",
+    "filename": "ProductVideoStudio_V1.0.0-RC10_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC10/ProductVideoStudio_V1.0.0-RC10_Patch.pvs",
+    "bytes": 2093584,
+    "sha256": "91561502F557EE38534410BA595012C26FACD4CFAB36AD154EC7B021410F7FAE",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "BxHRtuH6OVgh8fr+62hfKvwps8i2x3q6vCXln/IZ6zjW845dbwpjoe8nTtrC1qBM+e5Ti6fxJ0hcxj9s"
+      "wrapped_key_b64": "5hVYucb7Ga6Ak7xSzurN6VGx45uTmRpErsZQiFszuzMBD0i6jfMv6H6vSlyMkCgKfWjlyGJddLgZs4VT"
     }
   }
 }
