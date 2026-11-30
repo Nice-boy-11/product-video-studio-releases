@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC8",
+  "version": "1.0.0-RC9",
   "runtime_generation": 1,
-  "published_at": "2026-11-30T03:06:43.737458+00:00",
+  "published_at": "2026-11-30T03:45:13.798151+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC8 候选交付版（RC）",
-    "新增直观拨杆多路自定义调色：提供双色分相（橙/蓝）、三相分色（橙/蓝/黄）快捷预设，支持单色/双色/三色/四色切换、常用工业色一键点选与色序左右调换",
-    "新增按规格独立配色与「+ 同款异色」同框出片：支持各规格单独绑色，支持同一型号复制橙色柄、彩色柄同框展示并自选剖面主型号",
-    "新增旧架构显卡（如 GTX 10 系列）精准架构提示与渲染进行中升级防中断保护"
+    "连接器产品视频工作台 V1.0.0-RC9 候选交付版（RC）",
+    "提供全橙单色柄、橙蓝双色柄、橙黄蓝/橙蓝黄三色柄与四色彩色柄，支持统一单色与按实际孔位数逐路设色",
+    "新增按规格独立配色绑定与「+ 同款异色」多配色同框出片",
+    "新增旧架构显卡（如 GTX 10 系列）精准识别与渲染进行中升级防中断保护"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC8_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC8/ProductVideoStudio_V1.0.0-RC8_Patch.pvs",
-    "bytes": 2082240,
-    "sha256": "A2DB2BBE1B74508099A53E603D2316AE20CD1AF2F2F0F28F07370DE8E0D86F35",
+    "filename": "ProductVideoStudio_V1.0.0-RC9_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC9/ProductVideoStudio_V1.0.0-RC9_Patch.pvs",
+    "bytes": 2083137,
+    "sha256": "2EDD661AE243011B2C1C4AF3C6D220B54D6B30BE8EB8E472B732270DDFC6DCBA",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "ehqjWyvJIBUIE5S0mdwlAG1aTkED4ShzGQbZQ4NLfOV9O2I7csZJuve3H+5fwKPV3gCKvU321y+FVNn8"
+      "wrapped_key_b64": "BxHRtuH6OVgh8fr+62hfKvwps8i2x3q6vCXln/IZ6zjW845dbwpjoe8nTtrC1qBM+e5Ti6fxJ0hcxj9s"
     }
   }
 }
