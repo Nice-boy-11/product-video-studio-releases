@@ -1,24 +1,26 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC10",
+  "version": "1.0.0-RC11",
   "runtime_generation": 1,
-  "published_at": "2026-11-30T08:46:58.498865+00:00",
+  "published_at": "2026-12-02T07:33:30.759191+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC10 候选交付版（RC）",
-    "新增低内存分块渲染防溢出与未完成任务「继续渲染」断点续跑，大幅降低多规格长视频内存占用且不影响高配独显速度",
-    "修复在线升级自动重启进程树清理导致升级中断的问题",
-    "提供直观手柄色预设、按孔位数逐路设色、按规格独立配色与「+ 同款异色」多色同框出片"
+    "连接器产品视频工作台 V1.0.0-RC11 候选交付版（RC）",
+    "优化非光追显卡渲染调度：不含硬件光追核心的旧款显卡自动切换原生 CUDA 通用显卡通道并准确展示硬件状态，所有 RTX 光追显卡保持原生全速光追",
+    "新增渲染剩余时间实时预估与预计完成时刻显示（支持跨分段与断点续跑防失真计时），底部导出栏按本机显卡档位、画质与透明外壳动态估算参考耗时",
+    "优化同款异色分身管理：自动按配色去重命名并随调色实时同步，规格行新增 #1/#2 序号徽章与「设为剖面款」一键指定按钮，剖面主型号下拉框附带配色摘要与实时色点预览",
+    "新增低内存分块渲染防溢出机制与失败任务一键断点续跑，大幅降低长视频合成内存占用",
+    "修复在线升级自动重启偶发中断问题，提升软件版本一键更新成功率"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC10_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC10/ProductVideoStudio_V1.0.0-RC10_Patch.pvs",
-    "bytes": 2093584,
-    "sha256": "91561502F557EE38534410BA595012C26FACD4CFAB36AD154EC7B021410F7FAE",
+    "filename": "ProductVideoStudio_V1.0.0-RC11_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC11/ProductVideoStudio_V1.0.0-RC11_Patch.pvs",
+    "bytes": 2100289,
+    "sha256": "4D50106307B7603581C0C8CAF1F7365BBD77815634DA5165EAE831A3AD2ABB57",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "5hVYucb7Ga6Ak7xSzurN6VGx45uTmRpErsZQiFszuzMBD0i6jfMv6H6vSlyMkCgKfWjlyGJddLgZs4VT"
+      "wrapped_key_b64": "gRP/HZ09Em505KflUdyM9FPA8VZcK86SIJWbwe8R8IeSzRd3xo2zhlgyQR5lTyXxGKHk7YJclUjCnSLR"
     }
   }
 }
