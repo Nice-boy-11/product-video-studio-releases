@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC12",
+  "version": "1.0.0-RC13",
   "runtime_generation": 1,
-  "published_at": "2026-12-02T08:37:00.986212+00:00",
+  "published_at": "2026-12-02T09:36:25.961701+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC12 候选交付版（RC）",
+    "连接器产品视频工作台 V1.0.0-RC13 候选交付版（RC）",
+    "修正第 04/05 章剖面与导流镜头构图：引入抬杆最高点与前排底面纵向包络解算，消除多极长体端子顶部拨杆出画及前排剖面夹线口被底部字幕遮挡的问题",
     "优化规格列表与剖面选择器排版：拉宽勾选框与序号留白、消除剖面高亮竖条碰撞，将壳体与拨杆色标融入「独立配色」按钮，并将剖面演示主型号下拉框与色标胶囊单行等高对齐",
     "优化同款异色分身与多极数配色摘要：2P/3P/4P/6P 按实际物理路数精准展示拨杆色名，分身条目自动缩进并按配色实时去重命名",
     "优化非光追显卡渲染调度：不含硬件光追核心的旧款显卡自动切换通用显卡通道并准确展示硬件状态，所有 RTX 光追显卡保持原生全速光追",
-    "新增渲染剩余时间实时预估与预计完成时刻显示（支持跨分段与断点续跑防失真计时），底部导出栏按本机显卡档位、画质与透明外壳动态估算参考耗时",
-    "新增低内存分块渲染防溢出机制、失败任务一键断点续跑及在线升级稳定性加固"
+    "新增渲染剩余时间实时预估、低内存分块渲染防溢出机制、失败任务一键断点续跑及在线升级稳定性加固"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC12_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC12/ProductVideoStudio_V1.0.0-RC12_Patch.pvs",
-    "bytes": 2100627,
-    "sha256": "81BEF1BA8DC360A7A60B134ED7D4B01155873EE599634BCB185E3C58686CA966",
+    "filename": "ProductVideoStudio_V1.0.0-RC13_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC13/ProductVideoStudio_V1.0.0-RC13_Patch.pvs",
+    "bytes": 2101965,
+    "sha256": "8470ED486BE7195B8BDC98C2C2B7AEA306561818F3711C7F466C907A5524EFDE",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "JKpWLXzSlTLrcaKWBbgo2Yk65IX5an+mE/XUSaWhF+7gyamNjyT9UzwIJhHAxTdNmGbGyJyxYqjWwH6n"
+      "wrapped_key_b64": "VBFnuwaHYxjGkXNamkSXyFjXaCRIcgUXC86+1riE4qkd7YbIkYu6beHIgRcx1lw7Rm7ixgQHH4GIx6cy"
     }
   }
 }
