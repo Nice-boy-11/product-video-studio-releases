@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC14",
+  "version": "1.0.0-RC15",
   "runtime_generation": 1,
-  "published_at": "2026-12-02T10:35:17.405345+00:00",
+  "published_at": "2026-12-03T14:33:26.132062+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC14 候选交付版（RC）",
-    "消除透明 PC 外壳旋转频闪：重构无临界角阶跃水白光学折射材质与三轴防共面微偏置，关闭折射焦散并加入高光钳制，大幅提升多片拼接透明壳旋转平滑度与内部铜件通透感",
-    "统一开场与片尾多规格同框排版：双规格与三规格同框时首尾保持一致紧凑间距与相同左右排列顺序，消除首尾间距突增与左右互换",
-    "修正第 04/05 章剖面与导流镜头构图：引入抬杆最高点与前排底面纵向包络解算，消除多极长体端子顶部拨杆出画及前排剖面夹线口被底部字幕遮挡的问题",
-    "优化规格列表与剖面选择器排版：拉宽勾选框与序号留白、将壳体与拨杆色标融入「独立配色」按钮，剖面主型号下拉框与色标胶囊单行等高对齐",
-    "优化非光追显卡渲染调度、实时剩余时间预估、低内存分块防溢出及在线热更稳定性"
+    "连接器产品视频工作台 V1.0.0-RC15 候选交付版（RC）",
+    "升级摄影级写实线材系统：新增自适应深浅油墨的 AWM / IEC 护套喷码印字、挤出 PVC 次表面缎面高光与微丝纹、剥口圆润倒角、高纯无氧紫铜丝光泽，以及自然垂向台面的柔顺线束弧度与接触投影",
+    "消除透明 PC 外壳旋转频闪：重构无临界角阶跃水白光学折射材质与三轴防共面微偏置，大幅提升多片拼接透明壳旋转平滑度与内部铜件通透感",
+    "统一开场与片尾多规格同框排版：双规格与三规格同框时首尾保持一致紧凑间距与相同左右排列顺序",
+    "修正第 04/05 章剖面与导流镜头构图：消除多极长体端子顶部拨杆出画及前排剖面夹线口被底部字幕遮挡的问题",
+    "优化规格列表排版、非光追显卡渲染调度、实时剩余时间预估及低内存分块防溢出机制"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC14_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC14/ProductVideoStudio_V1.0.0-RC14_Patch.pvs",
-    "bytes": 2102898,
-    "sha256": "809D91D4A0424E6103CB3E99360F53D1367F3C6D70C659F9CA4BFAFB988AF50C",
+    "filename": "ProductVideoStudio_V1.0.0-RC15_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC15/ProductVideoStudio_V1.0.0-RC15_Patch.pvs",
+    "bytes": 2111605,
+    "sha256": "AFEE604BF86ED0B32A7DC501AA3B159056C6830DC24C1FAFDA581135EB280207",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "rTwp8d5QvtIMM8PcIsekCnmTLhwo86zKdwjXybnj7gF2STPNZLHKz3Ui+vobgXgA3sOI3RnFGswwqww+"
+      "wrapped_key_b64": "GP5l2tTyOOx96LM7y+uiXDkMCmUO7DNFhdct99I+lk8Ujazb/4KSpip6VnEdyn1R2nQlmbNfvuxYNmbQ"
     }
   }
 }
