@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC15",
+  "version": "1.0.0-RC16",
   "runtime_generation": 1,
-  "published_at": "2026-12-03T14:33:26.132062+00:00",
+  "published_at": "2026-12-07T09:22:57.071733+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC15 候选交付版（RC）",
-    "升级摄影级写实线材系统：新增自适应深浅油墨的 AWM / IEC 护套喷码印字、挤出 PVC 次表面缎面高光与微丝纹、剥口圆润倒角、高纯无氧紫铜丝光泽，以及自然垂向台面的柔顺线束弧度与接触投影",
+    "连接器产品视频工作台 V1.0.0-RC16 候选交付版（RC）",
+    "加固商业输出防泄露与目录净化：停止生成并移除三维场景工程文件及下载入口，自动清理历史与新建任务的中间参数和底层运行日志，客户打开输出目录仅保留干净成片与预览图（单任务立省约 60MB 空间）",
+    "升级摄影级写实线材系统：新增自适应深浅油墨的 AWM / IEC 护套喷码印字、挤出 PVC 次表面缎面高光与微丝纹、剥口圆润倒角、高纯无氧紫铜丝光泽，以及自然垂向台面的柔顺线束弧度",
     "消除透明 PC 外壳旋转频闪：重构无临界角阶跃水白光学折射材质与三轴防共面微偏置，大幅提升多片拼接透明壳旋转平滑度与内部铜件通透感",
-    "统一开场与片尾多规格同框排版：双规格与三规格同框时首尾保持一致紧凑间距与相同左右排列顺序",
-    "修正第 04/05 章剖面与导流镜头构图：消除多极长体端子顶部拨杆出画及前排剖面夹线口被底部字幕遮挡的问题",
+    "统一开场与片尾多规格同框排版，并修正第 04/05 章多极长体端子剖面镜头字幕安全区",
     "优化规格列表排版、非光追显卡渲染调度、实时剩余时间预估及低内存分块防溢出机制"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC15_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC15/ProductVideoStudio_V1.0.0-RC15_Patch.pvs",
-    "bytes": 2111605,
-    "sha256": "AFEE604BF86ED0B32A7DC501AA3B159056C6830DC24C1FAFDA581135EB280207",
+    "filename": "ProductVideoStudio_V1.0.0-RC16_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC16/ProductVideoStudio_V1.0.0-RC16_Patch.pvs",
+    "bytes": 2113037,
+    "sha256": "87B41A2CE9249369508A736298E8AED9A9ACE84AC3CC1A60AC7E2F3A3797A2BF",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "GP5l2tTyOOx96LM7y+uiXDkMCmUO7DNFhdct99I+lk8Ujazb/4KSpip6VnEdyn1R2nQlmbNfvuxYNmbQ"
+      "wrapped_key_b64": "URPhByiHx0BSIBwZFoE5q7eRj2Q17Ku1OWZ7KlXFieB0EuaRAmUgnuHFYiaoTC/Xd/HxyC3jM8MXPWtC"
     }
   }
 }
