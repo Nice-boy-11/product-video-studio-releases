@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC19",
+  "version": "1.0.0-RC20",
   "runtime_generation": 1,
-  "published_at": "2026-12-10T11:14:49.942949+00:00",
+  "published_at": "2026-12-10T11:50:40.736769+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC19 候选交付版（RC）",
-    "新增旗舰光追工作站奇偶帧交错均衡双通道满血加速与三重硬件安全锁：检测到桌面旗舰显卡（RTX 5070 Ti / 5080 / 5090 / 4080 / 4090 等）且实时空闲物理内存 ≥ 14GB、实时空闲显存 ≥ 10GB 时自动启用奇偶帧交错双通道并发渲染（两路进程同步推进各章节、同时收工，消除尾段单跑掉速），主流显卡与忙碌机器严格锁定稳妥单通道，异常自动无缝降级续跑",
-    "新增全机型四项零画质损失安全提速：纯静止三维定格区间自动无损复用相邻帧（省去约 25%–35% 重复光追计算，动态字幕与进度条仍逐帧独立高清合成）、末尾高清字幕浮层升级 4 线程 8 帧限流预合成、显式解除 Windows 11 后台进程 EcoQoS 小核限速，并将中间临时序列帧改为快速无损写出",
-    "升级全系列柔性写实线缆与第 05 章曲线轨迹导流追踪：统一饱满 PVC 护套线径、缎面清漆高光脊、清晰 AWM / IEC 喷码及自然 S 型舒展弧线，发光电流箭头全程沿弯曲导线三维中心线零视差贴合行进",
-    "新增展示视角控制、一键生成 6 面高清产品图及可选三维长宽高尺寸标注（支持 7 种展示面快捷预设、仰俯旋转微调与随时勾选显隐尺寸线）",
-    "修复 3:4 竖版画面底部灰边并放大竖版产品景别约 2 倍，消除第 02/03 章卡片在 1:1 方版及长文案下的文字重叠"
+    "连接器产品视频工作台 V1.0.0-RC20 候选交付版（RC）",
+    "新增零降质弹片物理运动曲线精确指纹缓存：完整保留 37 股绞合铜丝与模压外壳全顶点碰撞求解精度，对全顶点 SHA-256 指纹匹配的规格直接毫秒级复用精确 float64 运动曲线（内置全系列 16 款规格已随包预计算秒开，自建新型号首次求解后自动持久化缓存），消除快检与成片开头约 70 秒的启动等待",
+    "优化三维场景启动期实时分步进度与在线更新体验：模型装配与机构准备阶段实时推送细分进度，更新包改为 32KB 平滑流式下载并实时显示下载速率（KB/s / MB/s）",
+    "旗舰光追工作站奇偶帧交错均衡双通道满血加速与三重硬件安全锁：检测到桌面旗舰显卡（RTX 5070 Ti / 5080 / 5090 / 4080 / 4090 等）且实时空闲物理内存 ≥ 14GB、实时空闲显存 ≥ 10GB 时自动启用奇偶帧交错双通道并发渲染，主流显卡与忙碌机器严格锁定稳妥单通道",
+    "全机型四项零画质损失安全提速：纯静止三维定格帧无损复用、末尾高清字幕浮层 4 线程 8 帧限流预合成、显式解除 Windows 11 后台进程 EcoQoS 小核限速、中间临时序列帧快速无损写出",
+    "全系列柔性写实线缆、第 05 章曲线轨迹导流追踪、7 预设多角度展示与一键 6 面高清产品图及可选三维长宽高尺寸标注"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC19_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC19/ProductVideoStudio_V1.0.0-RC19_Patch.pvs",
-    "bytes": 2154238,
-    "sha256": "F95DD846859167EBA09BEA42AA005695A635B28C8419B3EA552362C41677B485",
+    "filename": "ProductVideoStudio_V1.0.0-RC20_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC20/ProductVideoStudio_V1.0.0-RC20_Patch.pvs",
+    "bytes": 2187834,
+    "sha256": "0D23797EDDDF22AB1700DE121662ABAA086B26870A8819840051A7554579DC60",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "sAOALAR+Dye7j+oG0Pe3qMp8aACD21Er0aTBudRmyD8Uw4aKtPtFZwPEpXoYAGloupNCjTToLOsuZLs4"
+      "wrapped_key_b64": "6y41D9uajqMC+RNAhIBFzg25MWinZoUl4lqhC+6oqJx7vqUJyuGwxo0mJVybrhGp412pTJBKDYjSUnIp"
     }
   }
 }
