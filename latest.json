@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC17",
+  "version": "1.0.0-RC18",
   "runtime_generation": 1,
-  "published_at": "2026-12-10T07:29:34.114820+00:00",
+  "published_at": "2026-12-10T08:23:36.714323+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC17 候选交付版（RC）",
+    "连接器产品视频工作台 V1.0.0-RC18 候选交付版（RC）",
+    "升级全系列柔性写实线缆与第 05 章曲线轨迹导流追踪：紧凑孔距与宽孔距端子统一采用饱满 PVC 护套线径、缎面清漆高光脊、清晰 AWM / IEC 喷码及自然 S 型舒展弧线，发光电流箭头全程沿弯曲导线三维中心线与切线角度零视差贴合行进",
     "新增展示视角控制与 6 面高清产品图一键渲染：支持默认动态运镜、多角度环视与自定义固定视角（含斜前立体、正面进线孔、前下仰视进线孔、侧面铭牌、顶部俯视、背面结构快捷预设及水平/俯仰/画面倍率微调）",
     "新增可选产品三维尺寸标注：自动按所选型号外轮廓投影绘制长、宽、高工程尺寸线与尺寸标签（支持自定义尺寸数值及随时勾选显示或隐藏，正交平视面自动隐藏透视缩短轴线）",
-    "升级第 05 章导流箭头曲线轨迹追踪：发光电流箭头全程沿柔性弯曲导线的三维中心线与切线弧度零视差贴合行进",
     "修复 3:4 竖版画面底部灰边并放大竖版产品景别约 2 倍，大幅提升竖版多规格与单品画面清晰度",
     "修复第 03 章导线说明卡与第 02 章参数卡在 1:1 方版及自定义长文案下的文字重叠问题，并自动去除重复导体材质后缀"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC17_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC17/ProductVideoStudio_V1.0.0-RC17_Patch.pvs",
-    "bytes": 2138077,
-    "sha256": "CDBBC240DC08AD553D0FFF8F126E372C257E1F827FA0B569CE5CA80E0DAF6476",
+    "filename": "ProductVideoStudio_V1.0.0-RC18_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC18/ProductVideoStudio_V1.0.0-RC18_Patch.pvs",
+    "bytes": 2139751,
+    "sha256": "8AA09546F3BD5FE7D6C506F529837212B3F7F6715B743344DD1327853988AA62",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "Cp29NA6/7FRR0aiQWsm3UWmWwgGlT3nnOm0CscAGoMrJHgrykkKbKa1YrXtH8cIeg/J01ul4spPadN67"
+      "wrapped_key_b64": "iZdr8Bg6iG8Zi2FTp9HiTWQrXAdi/luoBSuYtoyXRwv/IuzmVptvdY6G0EUG6y2T4QsncQP6wv0rsGpG"
     }
   }
 }
