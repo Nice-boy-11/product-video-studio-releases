@@ -1,26 +1,25 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC20",
+  "version": "1.0.0-RC21",
   "runtime_generation": 1,
-  "published_at": "2026-12-10T11:50:40.736769+00:00",
+  "published_at": "2026-12-11T05:12:06.892426+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC20 候选交付版（RC）",
-    "新增零降质弹片物理运动曲线精确指纹缓存：完整保留 37 股绞合铜丝与模压外壳全顶点碰撞求解精度，对全顶点 SHA-256 指纹匹配的规格直接毫秒级复用精确 float64 运动曲线（内置全系列 16 款规格已随包预计算秒开，自建新型号首次求解后自动持久化缓存），消除快检与成片开头约 70 秒的启动等待",
-    "优化三维场景启动期实时分步进度与在线更新体验：模型装配与机构准备阶段实时推送细分进度，更新包改为 32KB 平滑流式下载并实时显示下载速率（KB/s / MB/s）",
-    "旗舰光追工作站奇偶帧交错均衡双通道满血加速与三重硬件安全锁：检测到桌面旗舰显卡（RTX 5070 Ti / 5080 / 5090 / 4080 / 4090 等）且实时空闲物理内存 ≥ 14GB、实时空闲显存 ≥ 10GB 时自动启用奇偶帧交错双通道并发渲染，主流显卡与忙碌机器严格锁定稳妥单通道",
-    "全机型四项零画质损失安全提速：纯静止三维定格帧无损复用、末尾高清字幕浮层 4 线程 8 帧限流预合成、显式解除 Windows 11 后台进程 EcoQoS 小核限速、中间临时序列帧快速无损写出",
-    "全系列柔性写实线缆、第 05 章曲线轨迹导流追踪、7 预设多角度展示与一键 6 面高清产品图及可选三维长宽高尺寸标注"
+    "连接器产品视频工作台 V1.0.0-RC21 候选交付版（RC）",
+    "修复全透明 PC 外壳在双通道模式下的显卡驱动上下文同步卡死：透明高折射外壳自动切换为满载单通道渲染（省一半显存且吞吐速度一致，彻底消除双进程光追/降噪抢占死锁），不透明常规壳继续走奇偶双通道极速出片",
+    "新增渲染子进程单帧超时看门狗与奇偶交错帧全量断点继承：任一渲染子进程异常无响应超 105 秒自动终止并无缝降级单通道续跑；取消/重试任务时完整继承奇偶两路全部已完成帧（不丢后半程偶数帧）",
+    "优化在线更新交互体验：点击「立即升级」0 秒即时切换按钮加载状态、授权校验并发竞速秒连国内加速镜像、提示信息直接展示在升级按钮正下方，支持 32KB 流式平滑进度与实时网速显示",
+    "内置全系列 16 款规格零降质弹片物理运动曲线精确指纹缓存秒开，纯静止三维定格帧无损复用与末尾浮层 4 线程预合成"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC20_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC20/ProductVideoStudio_V1.0.0-RC20_Patch.pvs",
-    "bytes": 2187834,
-    "sha256": "0D23797EDDDF22AB1700DE121662ABAA086B26870A8819840051A7554579DC60",
+    "filename": "ProductVideoStudio_V1.0.0-RC21_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC21/ProductVideoStudio_V1.0.0-RC21_Patch.pvs",
+    "bytes": 2192345,
+    "sha256": "AC3422C11C39210BE6BF307B8B4B4A9F2E7845AAD1EC495C3AF2C4BDF468094A",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "6y41D9uajqMC+RNAhIBFzg25MWinZoUl4lqhC+6oqJx7vqUJyuGwxo0mJVybrhGp412pTJBKDYjSUnIp"
+      "wrapped_key_b64": "sp8X5XINJ0FnOodO9R7ZocQuEreaLtaKeCkhREHIVXxikp/+jqjzmqZukwmAxggh97qMUqvi/xTOkoVi"
     }
   }
 }
