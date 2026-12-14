@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC23",
+  "version": "1.0.0-RC24",
   "runtime_generation": 1,
-  "published_at": "2026-12-14T11:04:52.896418+00:00",
+  "published_at": "2026-12-14T15:20:22.032171+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC23",
-    "透明 PC 高折射外壳提速约 35%（零画质损失）：在驱动 ≥ 610.60 的桌面旗舰显卡（RTX 5080 / 5090 / 4090 等，空闲显存 ≥ 10 GB）上自动解锁奇偶帧双通道满血并行渲染，保留 105 秒看门狗与原画质自动续跑保护。",
-    "消除逐帧 CPU 几何重算与剖面溶出重复光追：启动阶段一次性预烘焙非变形静态零件锐边网格，并在第 04 章剖面静止溶出段无损复用完整态与剖面态底图，在多核处理器上将末尾字幕浮层合成升级为 8 线程并发。",
-    "新增工作站与渲染自动防休眠保护：开启「工作站服务端模式」待命、任务排队渲染或回传成片期间自动阻止 Windows 整机休眠断网（显示器仍正常息屏省电），切回单机空闲后自动恢复系统电源策略。",
-    "完整包含工作站服务端 / 远程客户端协同渲染模式（TLS 证书绑定通信、一键持久放行局域网与异地虚拟组网防火墙、自建产品自动同步与成片自动回传）。"
+    "连接器产品视频工作台 V1.0.0-RC24",
+    "透明 PC 外壳光追提速约 47% 并优化底部阴影质感：保留前 4 层厚壁折光、底板模压字纹与柔和半透明阴影，深层隐藏接缝采用高透直通并开启跨帧加速结构驻留与自适应采样（旗舰双通道显卡 58 秒整片预计 12–15 分钟）。",
+    "修复第 04 章透明剖面夹线中底置 U 型弹片的开合受力位置：抬杆插线阶段保持真实板厚下压避让进线并与底板留出清晰气隙（不叠压），压回锁紧阶段裸铜丝顶面贴合导电排顶板、弹片压线舌回弹紧贴裸铜丝底面。",
+    "统一新建产品系列自动建档的默认三色拨杆配色为工业标准色（橙 / 黄 / 蓝），与工作台快捷配色预设保持一致。",
+    "包含工作站服务端 / 远程客户端协同渲染、奇偶帧双通道并行加速及工作站待命与渲染期间自动防休眠保护。"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC23_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC23/ProductVideoStudio_V1.0.0-RC23_Patch.pvs",
-    "bytes": 5705648,
-    "sha256": "0535188ADEAF8910088CAC232CE60282783990E76FBFC582AD55A49E93E03800",
+    "filename": "ProductVideoStudio_V1.0.0-RC24_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC24/ProductVideoStudio_V1.0.0-RC24_Patch.pvs",
+    "bytes": 5710826,
+    "sha256": "001C4E75D75B7465FD6B0CE57A59EDF17B09C7E639B6C98DCAB53B94A1997BD1",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "YD3VejuaIt39f2EOk4DNG7/wI93eRbBATY31eDL55Kb17HLYrVlWtymgipxFKuovAW7LXBbL5AVoOLVa"
+      "wrapped_key_b64": "8Wg3ZSg6tow3CMIf2XG+fplbtOyaHqLkO761nsLg2DXQaEQSTnW2BU7v8hyWmY9XmiZCf1AAnBF2HU+4"
     }
   },
-  "signature_ecdsa_p256_b64": "pEqUdc0Xw8wdRodB9TTw3YlPKXX0QiZUAK7m/Fp+tu0HSebxQ2sCE2lBbyqd5h2Ocd3ZJ/1SWp7MYCmZnhda0A=="
+  "signature_ecdsa_p256_b64": "FNRTiSuuy1Kj29Sxgbd4v+YYw+ZD/PhAK9CaPWpEm/2DqzXGTtduPWph+zRDcq8W8jFS+c6gcyeva38H5HyNFA=="
 }
