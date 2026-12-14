@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC22",
+  "version": "1.0.0-RC23",
   "runtime_generation": 1,
-  "published_at": "2026-12-14T09:13:50.545334+00:00",
+  "published_at": "2026-12-14T11:04:52.896418+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC22",
-    "新增工作站服务端与远程客户端协同渲染模式：支持办公局域网与异地虚拟组网 TLS 证书指纹绑定加密通信、一键复制连接信息与共享队列进度查看。",
-    "支持客户端自建产品模型包自动增量同步至工作站，渲染完成后自动回传高清成片与校验记录至客户端本机（断线重连自动补拉）。",
-    "新增工作站 Windows 防火墙规则检测、冲突端口自动排除与一键持久放行（默认兼容局域网与 100.64.0.0/10 虚拟组网网段，支持可选限定客户端 IP）。",
-    "强化任务提交断线重传幂等去重、局域网配置 Windows 账户级加密保护、异常重启成片状态恢复及 ECDSA 签名更新包原子替换回滚保护。"
+    "连接器产品视频工作台 V1.0.0-RC23",
+    "透明 PC 高折射外壳提速约 35%（零画质损失）：在驱动 ≥ 610.60 的桌面旗舰显卡（RTX 5080 / 5090 / 4090 等，空闲显存 ≥ 10 GB）上自动解锁奇偶帧双通道满血并行渲染，保留 105 秒看门狗与原画质自动续跑保护。",
+    "消除逐帧 CPU 几何重算与剖面溶出重复光追：启动阶段一次性预烘焙非变形静态零件锐边网格，并在第 04 章剖面静止溶出段无损复用完整态与剖面态底图，在多核处理器上将末尾字幕浮层合成升级为 8 线程并发。",
+    "新增工作站与渲染自动防休眠保护：开启「工作站服务端模式」待命、任务排队渲染或回传成片期间自动阻止 Windows 整机休眠断网（显示器仍正常息屏省电），切回单机空闲后自动恢复系统电源策略。",
+    "完整包含工作站服务端 / 远程客户端协同渲染模式（TLS 证书绑定通信、一键持久放行局域网与异地虚拟组网防火墙、自建产品自动同步与成片自动回传）。"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC22_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC22/ProductVideoStudio_V1.0.0-RC22_Patch.pvs",
-    "bytes": 5700947,
-    "sha256": "7D563C3760392BC36C86C8D64267D79AE842C2401E98CF2E3B1567255A77B056",
+    "filename": "ProductVideoStudio_V1.0.0-RC23_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC23/ProductVideoStudio_V1.0.0-RC23_Patch.pvs",
+    "bytes": 5705648,
+    "sha256": "0535188ADEAF8910088CAC232CE60282783990E76FBFC582AD55A49E93E03800",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "T/zbjCHMclAZFUs2VOXkEH9Q82reygm5Pjs5m7Yok5tNK+9/26AGQJaGBFQ6mFkZkB0BdEzYvSox4hVl"
+      "wrapped_key_b64": "YD3VejuaIt39f2EOk4DNG7/wI93eRbBATY31eDL55Kb17HLYrVlWtymgipxFKuovAW7LXBbL5AVoOLVa"
     }
   },
-  "signature_ecdsa_p256_b64": "QykZ79U1/Tsqe0K+L1ZYe4qNPz18qYrVN8cBw55T5Eg/WxvJWFadXcVen85/JYBa3YZuvP26urLr6VStjehQyQ=="
+  "signature_ecdsa_p256_b64": "pEqUdc0Xw8wdRodB9TTw3YlPKXX0QiZUAK7m/Fp+tu0HSebxQ2sCE2lBbyqd5h2Ocd3ZJ/1SWp7MYCmZnhda0A=="
 }
