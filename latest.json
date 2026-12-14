@@ -1,25 +1,26 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC21",
+  "version": "1.0.0-RC22",
   "runtime_generation": 1,
-  "published_at": "2026-12-11T05:12:06.892426+00:00",
+  "published_at": "2026-12-14T09:13:50.545334+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC21 候选交付版（RC）",
-    "修复全透明 PC 外壳在双通道模式下的显卡驱动上下文同步卡死：透明高折射外壳自动切换为满载单通道渲染（省一半显存且吞吐速度一致，彻底消除双进程光追/降噪抢占死锁），不透明常规壳继续走奇偶双通道极速出片",
-    "新增渲染子进程单帧超时看门狗与奇偶交错帧全量断点继承：任一渲染子进程异常无响应超 105 秒自动终止并无缝降级单通道续跑；取消/重试任务时完整继承奇偶两路全部已完成帧（不丢后半程偶数帧）",
-    "优化在线更新交互体验：点击「立即升级」0 秒即时切换按钮加载状态、授权校验并发竞速秒连国内加速镜像、提示信息直接展示在升级按钮正下方，支持 32KB 流式平滑进度与实时网速显示",
-    "内置全系列 16 款规格零降质弹片物理运动曲线精确指纹缓存秒开，纯静止三维定格帧无损复用与末尾浮层 4 线程预合成"
+    "连接器产品视频工作台 V1.0.0-RC22",
+    "新增工作站服务端与远程客户端协同渲染模式：支持办公局域网与异地虚拟组网 TLS 证书指纹绑定加密通信、一键复制连接信息与共享队列进度查看。",
+    "支持客户端自建产品模型包自动增量同步至工作站，渲染完成后自动回传高清成片与校验记录至客户端本机（断线重连自动补拉）。",
+    "新增工作站 Windows 防火墙规则检测、冲突端口自动排除与一键持久放行（默认兼容局域网与 100.64.0.0/10 虚拟组网网段，支持可选限定客户端 IP）。",
+    "强化任务提交断线重传幂等去重、局域网配置 Windows 账户级加密保护、异常重启成片状态恢复及 ECDSA 签名更新包原子替换回滚保护。"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC21_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC21/ProductVideoStudio_V1.0.0-RC21_Patch.pvs",
-    "bytes": 2192345,
-    "sha256": "AC3422C11C39210BE6BF307B8B4B4A9F2E7845AAD1EC495C3AF2C4BDF468094A",
+    "filename": "ProductVideoStudio_V1.0.0-RC22_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC22/ProductVideoStudio_V1.0.0-RC22_Patch.pvs",
+    "bytes": 5700947,
+    "sha256": "7D563C3760392BC36C86C8D64267D79AE842C2401E98CF2E3B1567255A77B056",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "sp8X5XINJ0FnOodO9R7ZocQuEreaLtaKeCkhREHIVXxikp/+jqjzmqZukwmAxggh97qMUqvi/xTOkoVi"
+      "wrapped_key_b64": "T/zbjCHMclAZFUs2VOXkEH9Q82reygm5Pjs5m7Yok5tNK+9/26AGQJaGBFQ6mFkZkB0BdEzYvSox4hVl"
     }
-  }
+  },
+  "signature_ecdsa_p256_b64": "QykZ79U1/Tsqe0K+L1ZYe4qNPz18qYrVN8cBw55T5Eg/WxvJWFadXcVen85/JYBa3YZuvP26urLr6VStjehQyQ=="
 }
