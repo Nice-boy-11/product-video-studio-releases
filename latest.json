@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC26",
+  "version": "1.0.0-RC27",
   "runtime_generation": 1,
-  "published_at": "2026-12-16T05:25:40.236215+00:00",
+  "published_at": "2026-12-16T07:56:28.418208+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC26",
-    "新增实时三维展示视角与配色交互预览：在「型号与配色」页可直接拖拽旋转、滚轮缩放三维模型，即时查看壳体与拨杆配色调整效果，并可切换标准视角快速归位。",
-    "新增 8 款中文播报音色（4 男 4 女）与实时试听：在「分镜与配音」页支持一键播放音色样音、逐段试听当前分镜朗读稿，联网时采用神经网络语音合成，断网时自动切换同音色本地离线语音。",
-    "优化透明剖面夹线运动与材质表现：校准无销摇篮拨杆开启角度与冲压凹槽定位，开位保留上下弹片水平气隙，带线压回保持原生刚性截面紧贴裸铜芯底面；修正透明 PC 剖面折射材质与电镀亮锡导电排色泽。",
-    "优化第 03 章对比导线左端全画幅延伸与多股铜丝立体截面，升级尼龙壳体细密晒纹质感，并增强远程客户端自动回传与局域网模式切换的稳定性。"
+    "连接器产品视频工作台 V1.0.0-RC27",
+    "优化不透明壳体剖面与第 03 章构图：尼龙/PC 不透明外壳剖切面改为同色哑光本色材质（消除底部黑色切面），自适应放大第 03 章产品主体占比，动态剥皮导线左端贯通画幅边缘。",
+    "精简第 03 章导线标签排版：常规紫铜默认隐藏材质后缀（历史草稿自动清理残留后缀），说明卡片按文案实际宽度紧凑收拢，消除中间大段空白。",
+    "支持实时三维展示视角与配色交互预览，提供 8 款中文播报音色（4 男 4 女）样音播放与单段朗读稿实时试听（联网神经网络语音，断网自动回退同音色本地离线语音）。",
+    "包含透明 PC 原材质剖面与电镀亮锡导电排、无销摇篮拨杆冲压凹槽定位与刚性截面回弹紧贴裸铜芯，以及远程客户端自动回传稳定性优化。"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC26_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC26/ProductVideoStudio_V1.0.0-RC26_Patch.pvs",
-    "bytes": 6976280,
-    "sha256": "34E5580D0073CD713048EB04BE6CD9227D299DF56228776C682993D326F16355",
+    "filename": "ProductVideoStudio_V1.0.0-RC27_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC27/ProductVideoStudio_V1.0.0-RC27_Patch.pvs",
+    "bytes": 6977120,
+    "sha256": "0BE1E06AC54CFF981368F319BD27A90680FAFE374B3E6DED5B2A39FCA3007ED1",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "yE2HC2BMmEFK8iWYN/sPZlsM3SBTjHyqyUNGJtWtaZgeVLLuOCnqmTPwQbkXGMzhJhwtCKRHFJt+vNbm"
+      "wrapped_key_b64": "eqP0uu8U5D68n6EDnu/WKga3JMrfNp4a1nI8pCF05mDY15SrVxDTomRt4Z7Qwz8PodZpk62d3NnT7+e5"
     }
   },
-  "signature_ecdsa_p256_b64": "7TAFDtEv2stnb+sWOqyA+H/T2r1bMwT3V3gTVn3aYZFPRw+ZV2GN+RhuIAwER5zkERrFLUJC0RLlSKhU/0Qf4A=="
+  "signature_ecdsa_p256_b64": "1D8m/tryQREpnAi3iwClQYQXJzPBSP3NGgJ8In7T5v25EdQ+XVAt17RRo5uzELuOzsJb/uXCa3tJ0teQQsIrTw=="
 }
