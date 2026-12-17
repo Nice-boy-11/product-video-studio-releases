@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC30",
+  "version": "1.0.0-RC31",
   "runtime_generation": 1,
-  "published_at": "2026-12-17T06:32:10.809758+00:00",
+  "published_at": "2026-12-17T07:20:10.407630+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC30",
+    "连接器产品视频工作台 V1.0.0-RC31",
+    "修复第 06 章全系列规格同框旋转对齐并防止预览误锁固定角度：统一主型号与其余规格转台基准角确保 100% 同向旋转定格，且在预览窗拖拽看结构或量尺寸时不再隐式篡改默认动态运镜模式。",
     "新增三维实时预览尺寸标注与高清导图：支持外廓长宽高实时联动、模型表面任意两点局部标尺（自动吸附特征角点并支持正交孔距与标称值修改），一键导出或复制 2K 纯白底产品尺寸标注图。",
     "产品系列库升级为「大类 → 细分小类」二级分类管理：内置接线端子、电源插头插座、金属按钮等分类与可折叠分组，支持新建入库选分类与已入库产品在线改分类。",
-    "优化第 04 章剖面金属质感：导电排按触点材质智能还原高导红紫铜与电镀亮锡色泽，夹持弹片升级为冷轧 301 各向异性拉丝不锈钢质感并消除封闭内腔暗影。",
-    "精简第 03 章适配导线清单输入项（隐藏冗余导体材质列），并优化远程客户端已保存加密连接口令的自动重连状态提示。"
+    "优化第 04 章剖面金属质感与导线清单：导电排智能还原高导红紫铜与电镀亮锡色泽，夹持弹片升级为冷轧 301 各向异性拉丝不锈钢质感，并隐藏第 03 章冗余导体材质列。"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC30_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC30/ProductVideoStudio_V1.0.0-RC30_Patch.pvs",
-    "bytes": 7014424,
-    "sha256": "ACC18CE1EB1DE486644D8377E74E170CF809472CA425621E8B655DD1F5B82286",
+    "filename": "ProductVideoStudio_V1.0.0-RC31_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC31/ProductVideoStudio_V1.0.0-RC31_Patch.pvs",
+    "bytes": 7014656,
+    "sha256": "2E591110A45CA2BF96D9E13E23689D90E2D773C95E0AF589B7DDC67A091A6692",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "ceosa0TBw/n1m6eXaiVKGvEZgsFA4xVaTQpw8s6g/SPgCHwz+ZyvOJKoCH/UYBIXoyXUAHtYUo5CYiEf"
+      "wrapped_key_b64": "++iUgsnR7sEss4zxl8jfNMZbx+aZzGan99M7nST4MLkfk5cAomTd1u+oJXsGcNwkg1WQhfc6VdHd55Dd"
     }
   },
-  "signature_ecdsa_p256_b64": "e27GtRmUgtUFstXYjpvT5VOm7KLMbcq4zpmNojZn3J0oCe5OZuCbEliJPy4t9NFupSCl3CkfIZqscFEd3jPtig=="
+  "signature_ecdsa_p256_b64": "a1alr6Xz5ijiDgTwH7STzYg3pDAUD2BX7uNDKuue27WNOCK0ZLRMboEJQqur0+0eZjZWwj2sIXbeuu3RTrL6lQ=="
 }
