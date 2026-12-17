@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC29",
+  "version": "1.0.0-RC30",
   "runtime_generation": 1,
-  "published_at": "2026-12-17T02:54:03.114158+00:00",
+  "published_at": "2026-12-17T06:32:10.809758+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC29",
-    "修复数据存储目录一键迁移报错：补齐后台迁移启动模块引用并以隔离模式运行外部搬迁进程，确保从系统盘 C: 选定 D/E 盘目录后自动完成数据搬迁、空间释放与平滑重启。",
-    "新增通用「从实拍图取色」工具并修复三维实时预览窗浅色外壳过曝：支持上传或粘贴产品实拍图一键识别与点选吸色（含影棚色阶校准），并校准 KC-6608 为实拍工业中灰配色。",
-    "优化不透明壳体同色剖切面、第 03 章产品放大、左端贯通剥皮长线与紧凑导线标签，消除灰色外壳底部黑色切面与卡片大段空白。",
-    "包含 8 款中文播报音色样音与单段朗读稿试听（联网神经网络语音，断网自动回退同音色本地离线语音）、透明 PC 原材质剖面及摇篮拨杆冲压凹槽定位优化。"
+    "连接器产品视频工作台 V1.0.0-RC30",
+    "新增三维实时预览尺寸标注与高清导图：支持外廓长宽高实时联动、模型表面任意两点局部标尺（自动吸附特征角点并支持正交孔距与标称值修改），一键导出或复制 2K 纯白底产品尺寸标注图。",
+    "产品系列库升级为「大类 → 细分小类」二级分类管理：内置接线端子、电源插头插座、金属按钮等分类与可折叠分组，支持新建入库选分类与已入库产品在线改分类。",
+    "优化第 04 章剖面金属质感：导电排按触点材质智能还原高导红紫铜与电镀亮锡色泽，夹持弹片升级为冷轧 301 各向异性拉丝不锈钢质感并消除封闭内腔暗影。",
+    "精简第 03 章适配导线清单输入项（隐藏冗余导体材质列），并优化远程客户端已保存加密连接口令的自动重连状态提示。"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC29_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC29/ProductVideoStudio_V1.0.0-RC29_Patch.pvs",
-    "bytes": 6994539,
-    "sha256": "A5A3DE76AD7E1646C8EFEF96A9D1780E90D71F4F1CA7F6A62DAA77332674DBFB",
+    "filename": "ProductVideoStudio_V1.0.0-RC30_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC30/ProductVideoStudio_V1.0.0-RC30_Patch.pvs",
+    "bytes": 7014424,
+    "sha256": "ACC18CE1EB1DE486644D8377E74E170CF809472CA425621E8B655DD1F5B82286",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "WKqJOn+QEz5EEdsF5ZRxZ1EfwHrWEk7WClsCMJQX4yu/nGxk2d1m0fgCYDQwaFQF+b09mFbsFEewqAFT"
+      "wrapped_key_b64": "ceosa0TBw/n1m6eXaiVKGvEZgsFA4xVaTQpw8s6g/SPgCHwz+ZyvOJKoCH/UYBIXoyXUAHtYUo5CYiEf"
     }
   },
-  "signature_ecdsa_p256_b64": "Mvi/HrXugMwsn6bVGL7zxtjwzhPOMI2lFBxgQc/1kMtbR0VMurXDICN342crVlEwZ+LReUhbQpCXvTd3cfp3Kg=="
+  "signature_ecdsa_p256_b64": "e27GtRmUgtUFstXYjpvT5VOm7KLMbcq4zpmNojZn3J0oCe5OZuCbEliJPy4t9NFupSCl3CkfIZqscFEd3jPtig=="
 }
