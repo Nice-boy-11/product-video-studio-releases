@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC32",
+  "version": "1.0.0-RC33",
   "runtime_generation": 1,
-  "published_at": "2026-12-17T12:23:20.968956+00:00",
+  "published_at": "2026-12-20T07:36:06.855115+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC32",
-    "升级注塑模具火花晒纹粗糙度与彩色拨杆圆角质感，并新增「内部导电排色泽」四档显式单选开关（自动 / 紫铜本色 / 镀锡银白 / 黄铜金色，实时同步三维预览与剖面出片）。",
-    "安装与在线热更自动无损解除外部网络下载文件锁定标记，并升级桌面端应用安全控制拦截的中文白标放行指引。",
-    "修复第 06 章全系列规格同框旋转对齐并防止预览拖拽误锁固定角度；支持三维实时预览外廓总尺寸、任意两点局部标尺及一键导出/复制 2K 白底尺寸图。",
-    "产品系列库升级为「大类 → 细分小类」二级分类管理，优化冷轧 301 拉丝不锈钢弹片质感，并精简第 03 章适配导线清单输入列。"
+    "连接器产品视频工作台 V1.0.0-RC33",
+    "新增「导轨安装款」分类与工作台行内分组即时切换：支持三维模型入库自动识别导轨/卡轨规格，已入库产品亦可在规格列表行内直接改绑常规款、带耳款或导轨款。",
+    "新增第 01 章开场展示（1–3 款）自定义开关与一键「精选 9 款集中展示」：支持自由指定 1–3 款开场代表规格，或按常规、带耳、导轨分类一键均匀精选最多 9 款代表规格。",
+    "大幅放大 1:1 方版与全画幅首尾产品占比并隔离超长异型件：收紧第 01 章开场留白，第 06 章对超长导轨条施加独立缩放并按分类列聚拢排布、叠加半透明毛玻璃分类标题角标。",
+    "保留注塑模具火花晒纹质感、内部导电排色泽四档单选开关及外部网络下载锁定自动解除机制。"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC32_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC32/ProductVideoStudio_V1.0.0-RC32_Patch.pvs",
-    "bytes": 7016308,
-    "sha256": "7CE3209F38897D62E2CA761748C371FC11D78D72A392A6091D4C7FFAAECE1967",
+    "filename": "ProductVideoStudio_V1.0.0-RC33_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC33/ProductVideoStudio_V1.0.0-RC33_Patch.pvs",
+    "bytes": 7035185,
+    "sha256": "3AE0940003EE06A3697F1876E2404FBC699E867CF1FCEBD37823DB6C543728D7",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "A4Lu3PiTsVDdJMulhw3g5Sct6QmFwcX5x8ZyJqA0Fqn/EBxn3toFIyN8SlgjDA7MQpDF3XRpzvTZyppy"
+      "wrapped_key_b64": "Cxq3kEe65C18IdmT8Z1RYAi8JMEtwH/rgdIDH2B3BZY7EkoVlDp4x334PbVL/vUAUNFbyZnG7NlODWm/"
     }
   },
-  "signature_ecdsa_p256_b64": "2OTIn6S/55Ij60jVnOKMJE5Ip2bGRoga4tbtptcuoypLPQW4FdRDnup1Uju1ADVReGOPcD19YLtRxUZinmnAug=="
+  "signature_ecdsa_p256_b64": "N9EsBKjI/bUP9OsVpCcvNE7L9d925pHwZxKiyBh7zbnPuC4EGdti7ljbt2LAoyi5by0VbVBkmVA36Jb8jgvJLw=="
 }
