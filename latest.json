@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC34",
+  "version": "1.0.0-RC35",
   "runtime_generation": 1,
-  "published_at": "2026-12-21T11:12:30.859233+00:00",
+  "published_at": "2026-12-23T06:15:28.959662+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC34",
-    "新增「按文件夹批量导入资料库」：支持直接扫描含海量工程文件的产品总目录，自动过滤非入库中间源图档，后台逐款自动拆解规格分组、提取 PDF 规格书参数、从实拍图取壳体色并隔离缺内构异常模型。",
-    "升级工作站集中共享型号资料库：客户端新建型号、批量建档及维护资料自动直通同步至渲染工作站，团队各运营客户端打开即同步共享型号、三维预览与原厂规格书，直接勾选规格即可提交出片。",
-    "新增「规格书与资料」档案面板与一键「保存为型号标准配置」：支持随时在线查阅/补传原厂 PDF 规格书与实物参考图，支持一键固化型号默认勾选规格、开场代表款、分组、配色及参数表供全团队复用。",
-    "保留「导轨安装款」分类与行内分组切换、第 01 章开场 1–3 款自选、一键精选 9 款集中展示及 1:1 方版首尾分类放大排布特性。"
+    "连接器产品视频工作台 V1.0.0-RC35",
+    "新增工作站分级双口令管理（「资料库管理员口令」与「运营出片口令（公域只读 · 私域出片）」）：运营端可共享选用公域型号、查阅原厂规格书并在本机私域独立编辑文案配色出片，双重拦截对公域资料库的误改或删除。",
+    "新增 6 大分镜段落自由勾选与多店铺差异化短视频一键组合：支持一键导出「仅透明剖面接线（15.5 秒）」、「外观 + 剖面接线」、「主图精简三段版」等任意 1–6 段组合，单段成片自动省略章节序号并按实际帧数缩短渲染耗时。",
+    "优化透明聚碳酸酯（PC）外壳三维实时预览通透度：在不增加显卡负载的前提下消除多腔体透明外壳白雾叠加，清晰透视内部导电排、夹持弹片与拨杆结构。",
+    "保留「按文件夹批量导入资料库」、「规格书与资料」档案面板与一键「保存为型号标准配置」等企业共享资料库能力。"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC34_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC34/ProductVideoStudio_V1.0.0-RC34_Patch.pvs",
-    "bytes": 7091635,
-    "sha256": "FD972A880E9F1C61F6D9778E32B565D8F6D35F17FFFACAE600589F2BC993D923",
+    "filename": "ProductVideoStudio_V1.0.0-RC35_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC35/ProductVideoStudio_V1.0.0-RC35_Patch.pvs",
+    "bytes": 7105863,
+    "sha256": "2A64DF839E7BF6695BE75262DA7CA041C55ED612F8C3651804D98E39EC599CA3",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "jktNAy5EeHCSAIDQghB8xOi4qtPgPb8e6/7eVysD7waT0VxEgOhO6+IK3JFOaWwcaS3ZdRPpS4WDZ2VD"
+      "wrapped_key_b64": "81Rag7P5QWkdKXEglpYjXg0E25NnhUkpkTy3WtS7/xq1FEh+edbv/7hwLMOoWY7mbbpfnLlK0NGL6Du/"
     }
   },
-  "signature_ecdsa_p256_b64": "FVPX0HaLNBksZ8S30GZB0KcCPAOwp6nuLglruwkgRyTAqhTuFKY8VD1JkcP7u9Xapdv9CsSd5phK1h5e84r/uA=="
+  "signature_ecdsa_p256_b64": "5n80iugePvE/nGEYzfb9L37X8I5MQ673E+K2EHP5TNeZ4Kw2kqVmoMG7FSrDpjqR8zyEawseg0EYJuADbFCXAA=="
 }
