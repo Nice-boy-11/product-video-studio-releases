@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "product": "ProductVideoStudio",
-  "version": "1.0.0-RC36",
+  "version": "1.0.0-RC37",
   "runtime_generation": 1,
-  "published_at": "2026-12-25T03:40:54.513613+00:00",
+  "published_at": "2026-12-25T09:31:17.449281+00:00",
   "notes": [
-    "连接器产品视频工作台 V1.0.0-RC36",
-    "新增「三维爆炸拆解」12 秒章节与全自动真实装配顺序拆装：自动识别侧拼模组壳体（端盖先滑离，拨杆、弹片与紫铜排沿内腔轴向依次侧抽零穿模）与上下分盖壳体（按底座、导电触点、夹持弹片、上盖、拨杆真实扣合顺序垂直拆装），配套四张毛玻璃用料引线卡片，支持单段 12 秒短片或 1–7 段自由组合。",
-    "新增「9:16 竖屏 (1080×1920)」满屏短视频画幅：适配抖音、视频号等满屏竖屏场景，全面优化开场竖排、参数表上下排版、三维爆炸拆解、透明剖面夹线与片尾双列分组矩阵构图。",
-    "新增异常尺寸智能预警与开场 1:1 真实物理比例：建档检视与工作台规格列表自动识别尺寸显著偏离同系列常规比例的异常模型，支持顶部横幅一键取消勾选并在开场 3 选中自动跳过；开场同框固定采用 1:1 真实物理尺寸比例；手动改写外形尺寸偏差超 25% 时给出提醒。",
-    "优化同款异色配置与短片时长显示：修复自由组合短片在任务队列与审片区的总时长统计误差；新增同款异色在开场位未满 3 款时自动加入开场并展开配色抽屉，内置一键设为剖面主型号快捷入口；视角切换更名为「锁定静止视角（不旋转）」并温和提示至少保留 1 款开场规格。"
+    "连接器产品视频工作台 V1.0.0-RC37",
+    "升级侧拼模组壳体三维爆炸拆解为「多极自由拼装 + 紧凑放大」视图：自动按通道归组各单极壳体模块，展开时同步拉开极间卡扣缝隙直观展现多 P 拼接结构，回装时联动演示多极拼拢、内构入腔与扣合护盖（连体上下分盖款自动保持垂直扣合不拆极）。",
+    "大幅收紧爆炸拆解零件间距并放大主体画面占比：优化侧抽斜视角度与各画幅（16:9 / 1:1 / 3:4 / 9:16）横向填充率，消除零件拉散与竖屏主体偏小问题，产品与核心部件视觉面积显著提升。",
+    "统一补齐「侧端护盖」第 5 张用料引线标注，并引入闭式三卡宽度自适应算法：上排展示绝缘壳体与操作拨杆、下排展示导电触点、夹持弹片与侧端护盖，五条纯垂直引线在全部画幅下零折弯、零重叠。",
+    "完整保留 9:16 竖屏满屏导出、异常尺寸智能预警与开场 1:1 真实物理比例、同款异色防踩坑优化及自由组合短片准确时长统计。"
   ],
   "patch": {
-    "filename": "ProductVideoStudio_V1.0.0-RC36_Patch.pvs",
-    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC36/ProductVideoStudio_V1.0.0-RC36_Patch.pvs",
-    "bytes": 7136344,
-    "sha256": "CF772708C4C7B2BCF8E4850F898C16D5FEE239153D9C51172788E3791F0DF764",
+    "filename": "ProductVideoStudio_V1.0.0-RC37_Patch.pvs",
+    "url": "https://github.com/Nice-boy-11/product-video-studio-releases/releases/download/v1.0.0-RC37/ProductVideoStudio_V1.0.0-RC37_Patch.pvs",
+    "bytes": 7138109,
+    "sha256": "11904FA57F72BBCC16B1FC55913883DB604928C0A32921A8A324BB5F6B972C76",
     "min_runtime_generation": 1,
     "encryption": {
       "alg": "AES-256-GCM",
-      "wrapped_key_b64": "gNSkT5FF/T3w2A2ODgtd+HICRBgL08dmTfo+6TTUZqmm/fpPjp/fI8pYt+2xGImNQp31bom6sE8qI9vJ"
+      "wrapped_key_b64": "ICvR+5MFuUA7BKN90eXA1zzCSdZIMJDW237hl1mmfQ63vocm1bBE6yc6GBuq4qFKm3NjW5iCNHU8qgzZ"
     }
   },
-  "signature_ecdsa_p256_b64": "qpfO05nk7/39zPQauejgp9MBpJ5NOwVZtpTaTFCgq6GUmoxn30LQI/ofdUTtgSTHaYTtKLtGlUbOD27L8b8Ggg=="
+  "signature_ecdsa_p256_b64": "qAPJ1GW12ACwBeRByuu7CTDjtzsW1mqAfWfommwqv5n0M3xTfzASqp/wXEtk5jpUhLWbaTsX7+MTMfGSWd7ppA=="
 }
